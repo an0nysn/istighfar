@@ -1,0 +1,17 @@
+{
+  "dart.flutterSdkPath": "/home/an0n/development/flutter",
+  "dart.lineLength": 100,
+  "editor.formatOnSave": true,
+  "editor.rulers": [100],
+  "files.exclude": {
+    ".dart_tool": true,
+    "build": true,
+    ".idea": true,
+    "**/*.iml": true
+  },
+  "search.exclude": {
+    "build": true,
+    "godot_original": true,
+    "**/*.g.dart": true
+  }
+}
