@@ -28,7 +28,7 @@ The game is a static web app. A GitHub Actions workflow
 (`.github/workflows/deploy.yml`) builds it and publishes it to GitHub Pages on
 every push to `main`:
 
-1. Create a **public** GitHub repository, for example `astaghfirullah-path`.
+1. Create a **public** GitHub repository, for example `istighfar`.
 2. Push this project to it.
 3. In the repository: **Settings → Pages → Build and deployment → Source:
    GitHub Actions**.
